@@ -4,7 +4,7 @@ We are looking for interns to participate in Google Summer of Code (GSOC) to hel
 
 # How the GSOC Process Works
 
-We hope that CVAT.ai organization will be selected for [Google Summer of Code](https://summerofcode.withgoogle.com/). That was the first step in the process.
+We hope that CVAT.ai organization will be selected for [Google Summer of Code](https://summerofcode.withgoogle.com/). That is the first step in the process.
 
 Next, we have to submit a list of projects we want to get funding for. Based on our application Google will approve funding for a few projects. There is no guarantee that we will get funding for all the projects.
 
