@@ -14,6 +14,6 @@ Here are the steps you need to follow to apply as an intern for GSoC 2024.
 
 1. Go through the [list of projects](https://github.com/opencv/cvat/wiki/GSoC-2024#cvat-project-ideas-list) we are currently considering.
 1. Join our [Google group to talk to mentors](https://groups.google.com/g/cvat-gsoc-2024).
-1. Share your resume and other details (job+gsoc2024@cvat.ai). Please note that this is NOT a formal application. You have to apply directly to GSoC (see step below).
+1. Share your resume and other details (cvat-gsoc-2024@cvat.ai). Please note that this is NOT a formal application. You have to apply directly to GSoC (see step below).
 1. The mentors will review your application material and may reach out to you via email. They may also request a video interview. Based on your application and interview, the mentors may encourage you to apply formally to GSoC. However, just because a mentor likes your application does not guarantee you will get an internship. On the other hand, it is very unlikely you will get through if the mentor decides your application is not strong enough.
 1. Read [GSoC application process for students](https://google.github.io/gsocguides/student/) and Apply directly to GSoC. Check the deadlines at the site.
